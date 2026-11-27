@@ -1,4 +1,4 @@
-# TailDiff
+
 This is the PyTorch implementation of the paper "Structure-aware Contrastive Learning with Length-adaptive Fusion for Next POI Recommendation of Long-Tail Users".
 ---
 
